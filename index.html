@@ -565,6 +565,19 @@ TROCAR: pontos de troca rapida deste template
     .container, .hero-grade > *, .cartoes > *, .passos > *, .convenios-caixa > *, .depoimentos-grade > *, .sobre-grade > *, .local-grade > *, .rodape-grade > * { min-width: 0; max-width: 100%; }
     p, a, h1, h2, h3, li, span, blockquote { overflow-wrap: anywhere; }
     .botao { white-space: normal; text-align: center; max-width: 100%; }
+    @media (max-width: 767px) {
+      .container { padding: 0 16px; }
+      section { padding: 44px 0; }
+      .hero-grade, .cartoes, .passos, .convenios-caixa, .depoimentos-grade, .sobre-grade, .local-grade, .rodape-grade {
+        grid-template-columns: 1fr !important;
+        gap: 20px;
+      }
+      .local-item > div, .convenios-caixa > div, .topo-linha > * { min-width: 0; max-width: 100%; }
+      .cartao, .passo, .depoimento, .local-item, .convenios-caixa { padding: 22px 18px; }
+      .topo-botao { padding: 10px 14px; font-size: 0.875rem; min-height: 42px; }
+      .hero-ctas .botao, .local-acoes .botao { width: 100%; }
+      .whats-flutuante { width: 52px; height: 52px; right: 14px; bottom: 14px; }
+    }
   </style>
 </head>
 <body>
